@@ -47,7 +47,7 @@
       display-name = "Base";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
          &kp PG_UP   ,  &kp Q  &kp W  &kp E  &kp R  &kp T   ,   &kp Y  &kp U  &kp I     &kp O   &kp P     ,  &kp ESCAPE ,
-           &kp PG_DN ,  HRM_A  HRM_S  HRM_D  HRM_F  &kp G   ,   &kp H  HRM_J  HRM_K     HRM_L   HRM_SEMI  , &kp ENTER   ,
+           &kp PG_DN ,  &H4 A  &H3 S  &H2 D  &H1 F  &kp G   ,   &kp H  &H1 J  &H2 K     &H3 L   &H4 SEMI , &kp ENTER   ,
                &none ,  &kp Z  &kp X  &kp C  &kp V  &kp B   ,   &kp N  &kp M  &kp COMMA &kp DOT &kp FSLH  ,  &none      ,
       &kp BACKSPACE , &sl NAV_NUM_LAYER ,  &sk LEFT_SHIFT   ,   &kp TAB , &hrm RIGHT_ALT SPACE , &sc FN_MEDIA_LAYER DELETE
       )>;
