@@ -129,8 +129,8 @@
     fn_media_layer: fn_media_layer {
       display-name = "FnMedia";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-  &kp C_BRI_UP  ,  &kp F1  &kp F2  &kp F3  &kp F4  &kp C_VOL_UP  ,  H_SEMI PSCRN &none &studio_unlock &none &none ,  &trans ,
-  &kp C_BRI_DN  ,  &kp F5  &kp F6  &kp F7  &kp F8  H_K C_MUTE    ,  &none        &none &none          &none &none ,  &trans ,
+  &kp C_BRI_UP  ,  &kp F1  &kp F2  &kp F3  &kp F4  &kp C_VOL_UP  ,  &none &none &studio_unlock &none &none ,  &trans ,
+  &kp C_BRI_DN  ,  &kp F5  &kp F6  &kp F7  &kp F8  H_K C_MUTE    ,  &none        &UH1 C_PP   &UH2 C_MUTE   &UH3 C_AL_LOCK &UH4 PSCRN  ,
         &trans  ,  &kp F9  &kp F10 &kp F11 &kp F12 &kp C_VOL_DN  ,  &none        &none &kp LA(F4)     &none &kp RIGHT ,  &trans ,
                                 &kp INSERT , &caps_word , &kp CAPSLOCK    ,   &kp C_SLEEP , &none , &none
       )>;
