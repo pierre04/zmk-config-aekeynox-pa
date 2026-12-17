@@ -92,10 +92,10 @@
     nav_num_layer: nav_num_layer {
       display-name = "NavNum";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-       &trans  ,  S_DLLR  &kp HOME &kp UP   &kp END   &none   ,   S_STAR S_N7 S_N8  S_N9  S_FSLH   ,  &trans ,
-      &trans  ,  S_EQUAL   &kp LEFT &kp DOWN &kp RIGHT &digraph O N0 ,   S_PLUS S_N4  S_N5  S_N6  S_MINUS ,  &trans ,
-          &trans  ,  &none &none &none  &kp LS(N1) S_PRCNT            ,   S_DOT S_N1  &deux_perso &trois_perso S_COMMA  ,  &trans ,
-              &trans , &trans , &trans   ,   &trans , S_N0 , &kp LEFT_SHIFT
+       &trans  ,  S_DLLR  &kp HOME &kp UP   &kp END    &none           ,   S_STAR S_N7 S_N8        S_N9         S_FSLH  ,  &trans ,
+       &trans  ,  S_EQUAL &kp LEFT &kp DOWN &kp RIGHT  &digraph O N0   ,   S_PLUS S_N4 S_N5        S_N6         S_MINUS ,  &trans ,
+       &trans  ,  &none   &none    &none    &kp LS(N1) S_PRCNT         ,   S_DOT S_N1  &deux_perso &trois_perso S_COMMA ,  &trans ,
+                                           &trans , &trans , &trans    ,   &trans , S_N0 , &trans
       )>;
     };
 
@@ -110,9 +110,7 @@
       )>;
     };
 
-    // 6. NumRow layer -- bring the numbers to the homerow, keep shift+numbers for shortcuts and symbols
-    //                 -- space becomes shift+space, which is a no-break space with some OS layouts (e.g. Ergol)
-    //                 -- best used along with the VimNav layer
+    // 6. NumRow layer --  JE N’UTILISE PAS
     num_row_layer: num_row_layer {
       display-name = "NumRow";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
